@@ -1,2 +1,3 @@
 adolfintel/speedtest:latest
 jxxghp/moviepilot-v2:latest
+jxxghp/moviepilot-v3:latest

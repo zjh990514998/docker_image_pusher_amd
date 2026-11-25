@@ -1,2 +1,2 @@
-lthero1/auto-lady:latest
+envyafish/byte-muse:latest
 jxxghp/moviepilot-v3:latest

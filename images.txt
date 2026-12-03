@@ -1,2 +1,3 @@
+tailscale/tailscale:latest
 ansgoo/music-free:latest
 jxxghp/moviepilot-v3:latest
